@@ -1,0 +1,38 @@
+.work-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.work-intro {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-bottom: 3rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    
+}
+.work-gallery {
+    margin-bottom: 3rem;
+}
+.work-meta {
+    max-width: 1500px;
+    margin: auto;
+    text-align: left;
+    box-shadow: 0 1px 11px rgb(80, 61, 19);
+    border-radius: 15px;
+    padding: 1rem;
+    max-width: 1000px;
+    margin-bottom: 1.5rem;
+}
+.work-meta p {
+    margin: 0.4rem;
+    color: rgb(107, 79, 20);
+}
+.work-back{
+
+    transition: transform 0.3s ease;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.project-section p{
+text-align: center;
+}
